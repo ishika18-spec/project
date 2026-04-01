@@ -1,0 +1,115 @@
+<html>
+    <head>
+        <title>
+            distance calculator
+        </title>
+        <script>
+            function tanshi()
+            {
+                var a,b,c,d,e;
+                a=document.getElementById('a').value;
+                b=eval(a)*1000;
+                document.getElementById('b').value=b;
+            }
+            function tansh()
+            {
+                var a,b,c,d,e;
+                a=document.getElementById('a').value;
+                 b=document.getElementById('b').value;
+                c=eval(a)*10000;
+                document.getElementById('c').value=c;
+            }
+            function tans()
+            {
+                var a,b,c,d,e;
+                a=document.getElementById('a').value;
+                 b=document.getElementById('b').value;
+                 c=document.getElementById('c').value;
+                d=eval(a)*100000;
+                document.getElementById('d').value=d;
+            }
+            function tan()
+            {
+                var a,b,c,d,e;
+                a=document.getElementById('a').value="";
+                 b=document.getElementById('b').value="";
+                 c=document.getElementById('c').value="";
+                 d=document.getElementById('d').value="";
+                 }
+                  function METER()
+            {
+                var a,b,c,d,e;
+                a=document.getElementById('b').value;
+                b=eval(a)/1000;
+                document.getElementById('a').value=b;
+            }
+            function METE()
+            {
+                var a,b,c,d,e
+                a=document.getElementById('b').value;
+                b= eval(b)/10000;
+                document.getElementById('c').value=b;
+            }
+            2
+
+            
+                </script>
+    </head>
+    <body>
+        <CENTER> <H1><B>DISTANCE CALCULATOR</B></H1></CENTER>
+        <HR>
+            <BR>
+                <BR>
+                    <BR>
+      <CENTER>  <table cellpadding="20">
+<tr>
+   <td colspan="2"> 
+      <B> WRITE ONE OF THESE TO CONVERT IN ALL OF THESE</B>
+    </td>
+    <TD> </TD>
+</tr>
+<TR>
+    <TD>
+       <B> KILOMETER:</B>
+    </TD>
+<TD>
+    <input type="text" id="a">
+</TD>
+</tr>
+<TR>
+   <td> 
+      <B> METER: </B>
+    </td>
+    <TD><input type="text" id="b"></TD>
+</tr>
+<TR>
+    <TD><B> CENTIMETER:</B></TD>
+    <TD> <input type="text" id="c"></TD>
+</TR>
+<TR>
+    <TD><B>MILIMETER:</B></TD>
+    <TD> <input type="text" id="d"></TD>
+</TR>
+<tr>
+    <td>
+        <input type="button" value="KILOMETER" onclick="METER()">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="button" value="METER" onclick="tanshi()">
+    </td>
+    <TD>
+        <input type="button" value="CENTIMETER" onclick="tansh()" onclick="METE()">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="button" value="MILIMETER" onclick="tans()">
+    </TD>
+</tr>
+<TR>
+    <TD></TD>
+    <TD>
+         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                            
+        <input type="button" value="RESET" onclick="tan()">
+    </TD>
+</TR>
+ </table>
+      </CENTER>
+    </body>
+</html>

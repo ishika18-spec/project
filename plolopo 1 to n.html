@@ -1,0 +1,52 @@
+<html>
+  <head>
+        <title>
+            ploloplo
+        </title>
+        <script>
+            function palendrome()
+            {
+                var a,b,c,d,e;
+            d=0;
+                b=document.getElementById('b').value;
+                for(i=100;i<=999;i++)
+                { 
+                    d=0;
+                 c=eval(i)%10;
+                e=Math.floor(i/10);
+                d=eval(d)*10+eval(c);
+
+                 c=eval(e)%10;
+                e=Math.floor(e/10);
+                d=eval(d)*10+eval(c);
+
+                 c=eval(e)%10;
+                e=Math.floor(e/10);
+                d=eval(d)*10+eval(c);
+
+                if(d==i)
+                {
+                document.write(d+" ");
+                }
+            }
+             }
+        </script>
+    </head>
+    <body bgcolor="powderblue">
+        <center><h1><b> palindrome</b></h1></center>
+        <HR>
+            <BR>
+                <BR>
+                    <CENTER>
+                    <TABLE  CELLPADDING="15">
+                        <TR>
+                            <TD> ENTER THE ANY NUMBER :</TD>
+                            <TD> <input type="text" id="b"></TD>
+                        </TR>
+                        <TR>
+                            <TD> <input type="button" VALUE="CLICK" onclick="palendrome()"></TD>
+                        </TR>
+                    </TABLE>
+                    </CENTER>
+    </body>  
+</html>

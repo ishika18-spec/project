@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title> note</title>
+        <SCRIPT>
+            function note()
+            {
+                var a,b,c,d,e,f;
+                a=document.getElementById('a').value;
+                b=Math.floor(a/100);
+                c=eval(a)%100;
+                d=Math.floor(c/50);
+                e=eval(c)%50;
+                f=Math.floor(e/10);
+                document.getElementById('b').value=b;
+                document.getElementById('c').value=d;
+                document.getElementById('d').value=f;
+            }
+            function RESET()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+                c=document.getElementById('c').value="";
+                d=document.getElementById('d').value="";
+            }
+        </SCRIPT>
+    </head>
+    <body bgcolor="LAVENDER">
+        <center> <h1> <B>DENOMINATING NOTES</B></h1></center>
+        <HR>
+            <BR>
+                <BR>
+                    <CENTER>
+                        <TABLE CELLPADDING="15">
+                            <TR>
+                                <TD> ENTER THE TOTAL AMOUNT :</TD>
+                                <TD><input type="text" id="a"></TD>
+                            </TR>
+                            <TR>
+                                <TD> 100 RUPEES NOTES :</TD>
+                                <TD><input type="text" id="b"></TD>
+                            </TR>
+                            <TR>
+                                <TD> 50 RUPEES NOTES :</TD>
+                                <TD> <input type="text" id="c"></TD>
+                            </TR>
+                            <TR>
+                                <TD> 10 RUPEES NOTES :</TD>
+                                <TD><input type="text" id="d"></TD>
+                            </TR>
+                            <TR>
+                                <TD><input type="button" value="DENOMINATE" onclick="note()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="button" value="RESET"onclick="RESET()"></TD>
+                            </TR>
+                        </TABLE>
+                    </CENTER>
+    </body>
+</html>

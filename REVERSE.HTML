@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>
+            reverse
+        </title>
+        <script>
+            function CONVERT()
+            {
+                var a,b,c,d,e;
+            e=0;
+                b=document.getElementById('b').value;
+                for(a=b;a>0;)
+                {
+                d=a%10;
+                a=Math.floor(a/10);
+                e=eval(e)*10+eval(d);
+                }
+            document.write(e);
+            }
+        </script>
+    </head>
+    <body bgcolor="LAVENDER">
+        <center><h1><b> REVERSE VALUE</b></h1></center>
+        <HR>
+            <BR>
+                <BR>
+                    <CENTER>
+                    <TABLE  CELLPADDING="15">
+                        <TR>
+                            <TD> ENTER THE ANY NUMBER :</TD>
+                            <TD> <input type="text" id="b"></TD>
+                        </TR>
+                        <TR>
+                            <TD> <input type="button" VALUE="CLICK" onclick="CONVERT()"></TD>
+
+                        </TR>
+                    </TABLE>
+                    </CENTER>
+    </body>
+</html>

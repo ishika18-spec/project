@@ -1,0 +1,122 @@
+<html>
+    <head>
+        <title>
+            mini calculator
+        </title>
+        <style>
+            
+            #btn{
+                width: 100px;
+                height: 60px;
+                font-size: xx-large;
+            }
+                        #bti{
+                width: 100px;
+                height: 60px;
+                font-size: large;
+            }
+            
+        </style>
+        <script>
+            function tanshi()
+            {
+                var a,b,c;
+               a=document .getElementById('abc').value;
+               b=document .getElementById('bcd').value;
+               c=eval(a)+eval(b);
+               document.getElementById('cde').value=c;
+            }
+            function you()
+            {
+                var a,b,c;
+               a=document .getElementById('abc').value;
+               b=document .getElementById('bcd').value;
+               c=eval(a)-eval(b);
+               document.getElementById('cde').value=c;
+            }
+            function pgl()
+            {
+                var a,b,c;
+               a=document .getElementById('abc').value;
+               b=document .getElementById('bcd').value;
+               c=eval(a)*eval(b);
+               document.getElementById('cde').value=c;
+            }
+            function divide()
+     {
+                var a,b,c;
+               a=document .getElementById('abc').value;
+               b=document .getElementById('bcd').value;
+               c=eval(a)/eval(b);
+               document.getElementById('cde').value=c;
+            }
+            function percentage()
+                 {
+                var a,b,c;
+               a=document .getElementById('abc').value;
+               b=document .getElementById('bcd').value;
+               c=eval(a)*eval(b)/100;
+               document.getElementById('cde').value=c;
+            }
+            function RESET()
+            {
+                var a,b,c;
+               a=document .getElementById('abc').value="";
+               b=document .getElementById('bcd').value="";
+               document.getElementById('cde').value="";
+            }
+             function MODE()
+           {
+                var a,b,c;
+               a=document .getElementById('abc').value;
+               b=document .getElementById('bcd').value;
+               c=eval(a)%eval(b);
+               document.getElementById('cde').value=c;
+            }
+             </script>
+    
+    </head>
+        <body>
+<center> <h1><b> MINI CALCULATOR</b></h1></center>
+<HR>
+<BR>
+    <BR>
+        <BR>
+            <BR>
+               <CENTER> <TABLE CELLPADDING="20">
+<TR>
+    <td>ENTER THE FIRST NO.</td>
+<td><input type="text" id="abc"></td>
+</TR>
+<TR>
+    
+    <TD> ENTER THE SECOND NO.</TD>
+      <TD> <INPUT type="text" id="bcd"></TD>
+        
+</TR>
+<TR>
+   
+  <TD> THE RESULT IS</TD>
+  <TD>   <INPUT type="text" id="cde"></TD>
+    
+</TR>
+<TR>
+    <TD><input type="button" value="+" id="btn" onclick="tanshi()">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="button" value="-" id="btn" onclick="you()"></TD>
+    <TD><input type="button" value="*" id="btn"onclick="pgl()">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   <input type="button" value="/" id="btn" onclick="divide()"></TD>
+</TR>
+<tr>
+    <TD><a href="file:///C:/Users/Learning%20Tree/OneDrive/Desktop/tanshi/simple%20interest%20.html"><input type="button" value="SI" id="bti"></a>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="button" value="%" id="btn" onclick="percentage()"></TD>
+    <TD><input type="button" value="MODE" id="bti" onclick="MODE()">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="button" value="RESET" id="bti" onclick="RESET()"></TD>
+</tr>
+ </TABLE>
+               </CENTER>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<html>
+ <head>
+    <title> PALINDROME</title>
+    <script>
+        function PALINDROME()
+        {
+            var e,a,b,c,d=0;
+            a=document.getElementById('a').value;
+            e=a;    
+            b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                if (e==d)
+                {
+                    document.getElementById('b').value="IT IS A PALINDROME NUMBER";
+                }
+                else
+                {
+                    document.getElementById('b').value=" IT IS NOT A PALINDROME NUMBER";
+                }
+        }
+        function RESET()
+        {
+            var a,b;
+        a=document.getElementById('a').value="";
+        b=document.getElementById('b').value="";
+        }
+    </script>
+ </head>  
+ <body bgcolor="LAVENDER">
+    <center> <h1><b>PALINDROME</b></h1></center>
+    <HR>
+        <Br>
+            <br>
+            <center>
+                <table cellpadding="20">
+                    <tr>
+                        <td> ENTER THE NUMBER :</td>
+                        <td><input type="text" id="a"></td>
+                    </tr>
+                    <tr> 
+                        <td>  PALINDROME OR NOT :</td>
+                        <td> <input type="text" id="b" size="30" readonly></td>
+                    </tr>
+                    <tr>
+                        <td> <input type="button" value="PALINDROME" onclick="PALINDROME()"></td>
+                        <td> <input type="button" value="OVER MOUSE" onpointerover="PALINDROME()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <input type="button" value="RESET" onpointerover="RESET()"></td>
+                    </tr>
+                </table>
+            </center>
+ </body> 
+</html>

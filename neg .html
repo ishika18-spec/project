@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>negetive value</title>
+        <script>
+            function values()
+            {
+                var a,b,c;
+                a=document.getElementById('a').value;
+                if(a<0)
+                {
+                a=eval(a)*-1;
+                }
+                document.getElementById('b').value=a;
+             
+            }
+            function RESET()
+            {
+                var a,b,c;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="POWDERBLUE">
+        <center><h1><b>VALUE EXCHANGE</b></h1></center>
+        <hr>
+        <br>
+        <br>
+        <CENTER>
+            <table  cellpadding="15">
+                <tr>
+                    <td>
+                        ENTER THE NUMBER :
+                    </td>
+                    <td>
+                        <input type="text" id="a">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        THE VALUE :
+                    </td>
+                    <td>
+                        <input type="text" id="b">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="button" value="VALUE" onclick="values()">
+                    </td>
+                    <td> <input type="button" value="OVER MOUSE" onpointerover="values()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="button" value="RESET" onpointerover="RESET()">
+                </td>
+                </tr>
+            </table>
+        </CENTER>
+    </body>
+</html>

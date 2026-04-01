@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>
+            multiples
+        </title>
+    </head>
+    <body bgcolor="lavender">
+        <script>
+            function tanshi()
+            {
+                var a,b,c;
+                b=document.getElementById('b').value;
+                for(a=1;a<=10;a++)
+                {
+                    c=a*b;
+                    document.write("<font size='8'>");
+                    document.write(a+"*"+b+"="+c);
+                    document.write("</font><br>");
+                }
+            }
+        </script>
+        <br>
+        <br>
+        <br>
+        <br>
+        <center>
+            <table CELLPADDING="15">
+                <tr>
+                    <td> ENTER ANY NUMBER </td>
+                    <TD> <input type="text" id="b"></TD>
+                </tr>
+                <TR>
+                    <TD> <input type="button" value="CLICK" onclick="tanshi()"></TD>
+                </TR>
+            </table>
+        </center>
+    </body>
+</html>

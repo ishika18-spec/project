@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>
+            NATURAL NUMBER
+        </title>
+        <script>
+            function Tanshi()
+            {
+                var a,b,c,d;
+                b=document.getElementById('b').value;
+                c=0
+                for(a=1;a<=b;a++)
+            {
+                c=eval(c)+eval(a);
+                document.write(a+"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;")
+            }
+            document.write("the sum of natural numbers is:"+c);
+            }
+        </script>
+    </head>
+    <BODY bgcolor="powderblue">
+        <caption>
+            <H1>
+                <B> NATURAL NUMBER </B>
+            </H1>
+        </CENTER>
+        <BR>
+            <BR>
+                <BR>
+                    <BR>
+        <CENTER>
+            <TABLE CELLPADDING="15">
+                <TR>
+                    <td> ENTER ANY NUMBER :-</td>
+                    <TD> <input type="text" id="b"> </TD>
+                </TR>
+                <TR>
+                    <TD> <input type="button" value="CLICK" onclick="Tanshi()"></TD>
+                </TR>
+            </TABLE>
+        </CENTER>
+    </BODY>
+</html>

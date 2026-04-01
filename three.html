@@ -1,0 +1,71 @@
+<html>
+    <head>
+        <title>
+            THE GREATER NUMBER
+        </title>
+        <script>
+            function DIGIT()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value;
+                b=document.getElementById('b').value;
+                c=document.getElementById('c').value;
+                if(a>b && a>=c)
+            {                document.getElementById('d').value=a;
+            }
+            else if (b>c && b>=a)
+            {
+                document.getElementById('d').value=b;
+            }
+            else
+            {
+                document.getElementById('d').value=c;
+            }
+            }
+            function RESET()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+                c=document.getElementById('c').value="";
+                d=document.getElementById('d').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="LAVENDER">
+        <center><h1><b>WHICH ONE OF THESE IS A GREATER NUMBER ??</b></h1></center>
+        <hr>
+        <br>
+        <br>
+        <center>
+        <table cellpadding="15">
+            <tr>
+                <td>ENTER THE 1st NUMBER :</td>
+                <td><input type="text" id="a"></td>
+            </tr>
+            <tr>
+                <td> ENTER THE 2nd NUMBER : 
+                </td>
+                <Td> <input type="text" id="b"></Td>
+            </tr>
+            <tr>
+                <td>
+                ENTER THE 3rd NUMBER :
+                </td>
+                <td>
+                    <input type="text" id="c">
+                </td>
+            </tr>
+            <tr>
+            <td> WHICH ONE IS THE GREATER GREATER :</td>
+            <td> <input type="text" id="d"></td>
+            </tr>
+            <tr>
+                <td> <input type="button" value="GREATER NUMBER" onclick="DIGIT()"></td>
+                <td> <input type="button" value="OVER MOUSE" onpointerover="DIGIT()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="button" value="RESET" onpointerover="RESET()"></td>
+            </tr>
+        </table>
+        </center>
+    </body>
+</html>

@@ -1,0 +1,46 @@
+<HTML>
+    <HEAD>
+        <TITLE> 1122</TITLE>
+    </HEAD>
+    <script>
+        function VALUE()
+        {
+            var a,b,c;
+            a=document.getElementById('a').value;
+            b=document.getElementById('b').value;
+            c=b;
+            b=a;
+            a=c;
+            document.getElementById('a').value=a;
+            document.getElementById('b').value=b;
+        }
+        function RESET()
+        {
+            var a,b,c;
+            a=document.getElementById('a').value="";
+            b=document.getElementById('b').value="";
+        }
+    </script>
+    <BODY bgcolor="#FFE4E1">
+        <CENTER> <H1><B> VALUE EXCHANGE</B></H1></CENTER>
+        <HR>
+            <BR>
+                <BR>
+        <CENTER>
+            <TABLE CELLPADDING="15">
+                <TR>
+                    <TD><B>ENTER THE FIRST VALUE :</B> </TD>
+                    <TD><input type="text" id="a"></TD>
+                </TR>
+                <TR>
+                    <TD><B> ENTER THE SECOND VALUE :</B></TD>
+                    <TD> <input type="text" id="b"></TD>
+                </TR>
+                <tr>
+                    <td> <input type="button" value="CHANGE" onclick="VALUE()"></td>
+                    <TD> <input type="button" value="RESET" onclick="RESET()"></TD>
+                </tr>
+            </TABLE>
+        </CENTER>
+    </BODY>
+</HTML>

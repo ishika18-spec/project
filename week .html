@@ -1,0 +1,78 @@
+<html>
+    <head>
+        <title>
+            weeks
+        </title>
+        <script>
+            function dAY()
+            {
+                var a;
+                a=document.getElementById('a').value;
+                if(a==1)
+            {
+                document.getElementById('b').value="MONDAY";
+            }
+            else if(a==2)
+            {
+                document.getElementById('b').value="TUESDAY";
+            }
+            else if(a==3)
+            {
+                document.getElementById('b').value="WEDNESDAY";
+            }
+            else if(a==4)
+            {
+                document.getElementById('b').value="THURSDAY";
+            }
+            else if(a==5)
+            {
+                document.getElementById('b').value="FRIDAY";
+            }
+            else if(a==6)
+            {
+                document.getElementById('b').value="SATURDAY";
+            }
+            else if(a==7)
+            {
+                document.getElementById('b').value="SUNDAY";
+            }
+            else
+            {
+                document.getElementById('b').value="NOTHING";
+            }
+            }
+            function RESET()
+            {
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="#FFD1DC">
+        <center><h1><b>WEEKS</b></h1></center>
+        <hr>
+        <br>
+        <br>
+        <CENTER>
+            <table CELLPADDING="15">
+                <TR>
+                    <TD>
+                        ENTER THE NUMBER BETWEEN 1-7 :
+                    </TD>
+                    <TD>
+                        <input type="text" id="a">
+                    </TD>
+                </TR>
+                <TR>
+                    <TD> THE DAY OF THE WEEK :</TD>
+                    <TD> <input type="text" id="b" readonly></TD>
+                </TR>
+                <TR>
+                    <td> <input type="button" value="DAY OF THE WEEK" onclick="dAY()"></td>
+                    <td> <input type="button" value="OVER MOUSE" onpointerover="dAY()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="button" value="RESET" onclick="RESET()"></td>
+                </TR>
+            </table>
+        </CENTER>
+    </body>
+</html>

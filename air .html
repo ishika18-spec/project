@@ -1,0 +1,77 @@
+<html>
+    <head>
+        <title>
+            marks
+        </title>
+        <script>
+            function Tanshi()
+            {
+            var a,b,c,d,e,f,g,h,i;
+            a=document.getElementById('a').value;
+            b=document.getElementById('b').value;
+            c=document.getElementById('c').value;
+            d=document.getElementById('d').value;
+            e=document.getElementById('e').value;
+            f=eval(a)+ eval(b)+ eval(c)+ eval(d)+ eval(e);
+            document.getElementById('f').value=f;
+            g=eval(f)/5;
+            document.getElementById('g').value=g;
+            }
+            function RESET()
+            {
+                var a,b,c,d,e,f,g;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+                c=document.getElementById('c').value="";
+                d=document.getElementById('d').value="";
+                e=document.getElementById('e').value="";
+                f=document.getElementById('f').value="";
+                g=document.getElementById('g').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="LIGHTCORAL">
+        <center>
+            <b> <h1>MARKS </h1></b>
+        </center>
+        <HR>
+            <BR>
+                <BR>
+        <center>
+            <table cellpadding="20">
+                <tr>
+                    <TD>ENTER THE MARKS OF ENGLISH :</TD>
+                    <TD> <input type="text" id="a"></TD>
+                 </tr>
+                 <TR>
+                    <TD> ENTER THE MARKS OF HINDI :</TD>
+                    <TD><input type="text" id="b"></TD>
+                 </TR>
+                 <TR>
+                    <TD> ENTER THE MARKS OF MATHS :</TD>
+                    <TD><INPUT type="text" id="c"></TD>
+                 </TR>
+                 <TR>
+                    <TD>ENTER THE MARKS OF SCIENCE :</TD>
+                    <TD><input type="text" id="d"></TD>
+                 </TR>
+                 <TR>
+                 <TD>ENTER THE MARKS OF SOCIAL SCIENCE : </TD>
+                 <TD> <input type="text" id="e"></TD>
+                 </TR>
+                 <TR>
+                    <TD> THE TOTAL OF THE ALL  NUMBERS :</TD>
+                    <TD> <input type="text" id="f"></TD>
+                 </TR>
+                 <TR>
+                    <TD> THE PERCENTAGE :</TD>
+                    <TD> <input type="text" id="g"></TD>
+                 </TR>
+                 <TR>
+                    <TD> <input type="button" value="CONVERT" onclick="Tanshi()"></TD>
+                    <td> <input type="button" value="RESET" onclick="RESET()"></td>
+                 </TR>
+            </table>
+        </center>
+    </body>
+</html>

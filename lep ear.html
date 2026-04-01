@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>
+            leap year
+        </title>
+    </head>
+    <body>
+        <br>
+        <br>
+        <script>
+            for(a=1600;a<=2100;a++)
+        {
+            if(a%400==0 || a%4==0 && a%100!=0)
+        {
+            document.write(a+"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;")
+        }
+        if(a%40==0)
+        {
+            document.write("<br>")
+        }
+        }
+        </script>
+    </body>
+</html>

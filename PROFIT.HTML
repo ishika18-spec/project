@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>PROFIT & LOSS</title>
+        <script>
+            function profit()
+            {
+                var a,b,c;
+                a=document.getElementById('a').value;
+                b=document.getElementById('b').value;
+                if(a>b)
+            {
+                document.getElementById('c').value="PROFIT";
+            }
+            else
+            {
+                document.getElementById('c').value="LOSS";
+            }
+            }
+            function RESET()
+            {
+                var a,b,c;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+                c=document.getElementById('c').value="";
+            }
+            
+        </script>
+    </head>
+    <body bgcolor="POWDERBLUE">
+        <center><h1><b>PROFIT AND LOSS</b></h1></center>
+        <hr>
+        <br>
+        <br>
+        <CENTER>
+            <table  cellpadding="15">
+                <tr>
+                    <td>
+                        ENTER THE SELLING PRICE :
+                    </td>
+                    <td>
+                        <input type="text" id="a">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        ENTER THE COST PRICE :
+                    </td>
+                    <td>
+                        <input type="text" id="b">
+                    </td>
+                </tr>
+                <tr>
+                    <td> PROFIT OR LOSS :</td>
+                    <td> <input type="text" id="c"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="button" value="PROFIT & LOSS" onclick="profit()">
+                    </td>
+                    <td> <input type="button" value="OVER MOUSE" onpointerover="profit()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="button" value="RESET" onpointerover="RESET()">
+                </td>
+                </tr>
+            </table>
+        </CENTER>
+    </body>
+</html>

@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>
+            NATURAL NUMBER
+        </title>
+        <script>
+            function Tanshi()
+            {
+                var a,b,c;
+                a=document.getElementById('a').value;
+                b=1;
+                for(i=1;i<=a;i++)
+            {
+                b=eval(b)*eval(i);
+                document.write(i+"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;")
+            }
+            document.write("THE PRODUCT OF NATURAL NUMBERS ARE :-"+b);
+            }
+        </script>
+    </head>
+    <BODY bgcolor="#FEC8D8">
+        <CENTER>
+            <H1>
+                <B> NATURAL NUMBER </B>
+            </H1>
+        </CENTER>
+        <hr>
+        <br>
+        <BR>
+            <BR>
+        <CENTER>
+            <TABLE CELLPADDING="15">
+                <TR>
+                    <td><b> ENTER ANY NUMBER :-</b></td>
+                    <TD> <input type="text" id="a"> </TD>
+                </TR>
+                <TR>
+                    <TD> <input type="button" value="CLICK" onclick="Tanshi()"></TD>
+                </TR>
+            </TABLE>
+        </CENTER>
+    </BODY>
+</html>

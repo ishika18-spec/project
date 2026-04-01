@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <title>
+            population
+        </title>
+        <script>
+            function ILLITERATE()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value;
+                c=eval(a)*17/100;
+                document.getElementById('b').value=c;
+                b=eval(a)*35/100;
+                document.getElementById('c').value=b;
+            }
+             function RESET()
+            {
+                var a,b,c;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+                c=document.getElementById('c').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="LAVENDER">
+        <center> <h1>POPULATION</h1></center>
+        <HR>
+            <BR>
+                <BR>
+        <center>
+            <table cellpadding="15">
+                <TR>
+                    <TD><B>TOTAL POPULATION :</B></TD>
+                    <TD> <input type="text" id="a"></TD>
+                </TR>
+                <TR> 
+                    <TD><B>ILLITERATE MEN :</B></TD>
+                    <TD><input type="text" ID="b"></TD>
+                </TR>
+                <TR>
+                    <TD><B>ILLITERATE WOMEN :</B></TD>
+                    <TD><input type="text" id="c"></TD>
+                </TR>
+                <TR>
+                    <TD><input type="button" VALUE="POPULATION" onclick="ILLITERATE()"></TD>
+                    <TD> <INPUT type="button" value="RESET" onclick="RESET()"></TD>
+                </TR>
+            </table>
+        </center>
+    </body>
+</html>

@@ -1,0 +1,69 @@
+<html>
+<head>
+    <title>
+        DIVISION
+    </title>
+</head>
+<script>
+function tanshi()
+{'[;P]'
+// document.getElementById('first').value="Tanshi";
+// document.getElementById('second').value="Shreya";
+// document.getElementById('third').value="Neel";
+var a,b,c;
+a=document.getElementById('first').value;
+b=document.getElementById('second').value;
+c=eval(a)/eval(b);
+document.getElementById('third').value=c;
+}
+function you()
+{
+document.getElementById("first").value="";
+document.getElementById("second").value="";
+document.getElementById("third").value="";
+}
+</script>
+<body>
+    <CENTER>
+<tablE cellpadding="10">
+    <tr>
+<th colspan="2">
+DIVISION OF TWO NUMBER
+</TH>
+</tr>
+<tr>
+<td>
+    ENTER THE FIRST NO.
+</td>
+<td>
+    <input type="text" id="first">
+</td>
+</tr>
+<tr>
+    <td>
+        ENTER THE SECOND NO.
+    </td>
+    <td>
+        <input type="text" id="second">
+    </td>
+</tr>
+<tr>
+    <td>
+        THE ANSWER IS :
+    </td>
+    <TD>
+        <input type="text" id="third">
+    </TD>
+</tr>
+<TR>
+<TD>
+    <input type="button" VALUE="ANSWER" onclick="tanshi()">
+</TD>
+<TD>
+    <input type="button" value="RESET" onclick="you()">
+</TD>
+</TR>
+</table>
+</CENTER>
+</body>
+</html>

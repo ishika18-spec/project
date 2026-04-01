@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>
+            DEGREE
+        </title>
+        <SCRIPT>
+            function TANSHI()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value;
+                b=(eval(a)*(9/5))+32;
+                document.getElementById('b').value=b;
+            }
+            function RESET()
+            {
+            a=document.getElementById('a').value="";
+            b=document.getElementById('b').value="";
+            }
+            function TYPE()
+            {
+                var a,b,c;
+                a=document.getElementById('b').value;
+                b=(eval(a)-32)*(5.0/9.0);
+                document.getElementById('a').value=b;
+            }
+         </SCRIPT>
+    </head>
+    <BODY bgcolor="#FFE4E1">
+        <CENTER> <H1> <B> TEMPERATURE</B></H1></CENTER>
+        <HR>
+            <BR>
+                <BR>
+        <CENTER>
+        <table CELLPADDING="20">
+            <TR>
+                <TD>
+                   <b> ENTER THE CELSIUS :</b>
+                </TD>
+                <TD>
+                    <input type="text" id="a">
+                </TD>
+            </TR>
+            <TR>
+                <TD>
+                   <b> ENTER THE FAHRENHEIT :</b>
+                </TD>
+                <TD><INPUT type="text" id="b"></TD>
+            </TR>
+            <TR>
+                <TD><input type="button" VALUE="CELSIUS" onclick="TYPE()">
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+               <input type="button" VALUE="RESET" onclick="RESET()"></TD>
+                <TD><input type="button" value="FAHRENHEIT" onclick="TANSHI()"></TD>
+            </TR>
+        </table>
+        </CENTER>
+    </BODY>
+</html>

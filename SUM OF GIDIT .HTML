@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>
+            SUM OF DIGIT IN LOOP
+        </title>
+    </head>
+    <body bgcolor="lavender">
+        <script>
+            function tanshi()
+            {
+                var a,b,c,d,e;
+                e=0;
+                b=document.getElementById('b').value;
+                for(a=b;a>0;)
+                {
+                d=a%10;
+                a=Math.floor(a/10);
+                e=eval(e)+eval(d);
+                }
+            
+            document.write(e);
+            }
+        </script>
+        <center>
+            <b>
+                <h1> SUM OF DIGIT</h1>
+            </b>
+        </center>
+        <HR>
+        <br>
+        <br>
+        <center>
+            <table CELLPADDING="15">
+                <tr>
+                    <td> ENTER ANY NUMBER </td>
+                    <TD> <input type="text" id="b"></TD>
+                </tr>
+                <TR>
+                    <TD> <input type="button" value="CLICK" onclick="tanshi()"></TD>
+                </TR>
+            </table>
+        </center>
+    </body>
+</html>

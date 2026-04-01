@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title>
+            plus
+        </title>
+        <script>
+            function RESET()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+            }
+            function CONVERT()
+            {
+                
+                var a,b,c,d=0,e;
+                a=document.getElementById('a').value;
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                alert("hhh"+d);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                b=eval(a)%10;
+                a=Math.floor(a/10);
+                d=eval(d)*10+eval(b);
+                document.getElementById('b').value=d;
+            }
+        </script>
+    </head>
+    <body bgcolor="LAVENDER">
+        <center><h1><b> REVERSE VALUE</b></h1></center>
+        <HR>
+            <BR>
+                <BR>
+                    <CENTER>
+                    <TABLE  CELLPADDING="15">
+                        <TR>
+                            <TD> ENTER THE FIVE DIGIT NUMBER :</TD>
+                            <TD> <input type="text" id="a"></TD>
+                        </TR>
+                        <TR>
+                            <TD> THE REVERSE OF THE NUMBER :</TD>
+                            <TD> <input type="text" id="b"></TD>
+                        </TR>
+                        <TR>
+                            <TD> <input type="button" VALUE="CONVERT" onclick="CONVERT()"></TD>
+                            <TD> <input type="button"value="RESET"onclick="RESET()"></TD>
+                        </TR>
+                    </TABLE>
+                    </CENTER>
+    </body>
+</html>

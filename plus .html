@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>
+            plus
+        </title>
+        <script>
+            function RESET()
+            {
+                var a,b,c,d;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+            }
+            function CONVERT()
+            {
+                var a,b,c,d,e,f,g,h,i,j,k;
+                a=document.getElementById('a').value;
+                b=a%10;
+                c=Math.floor(a/10);
+                d=c%10;
+                e=Math.floor(c/10);
+                f=e%10;
+                g= Math.floor(e/10);
+                h=g%10;
+                i=Math.floor(g/10);
+                j=i%10;
+                k=eval(b)+eval(d)+eval(f)+eval(h)+eval(j);
+                document.getElementById('b').value=k;
+            }
+        </script>
+    </head>
+    <body bgcolor="LAVENDER">
+        <center><h1><b> ENTER THE FIVE DIGIT</b></h1></center>
+        <HR>
+            <BR>
+                <BR>
+                    <CENTER>
+                    <TABLE  CELLPADDING="15">
+                        <TR>
+                            <TD> ENTER THE FIVE DIGIT :</TD>
+                            <TD> <input type="text" id="a"></TD>
+                        </TR>
+                        <TR>
+                            <TD> THE SUM OF THE NUMBER :</TD>
+                            <TD> <input type="text" id="b"></TD>
+                        </TR>
+                        <TR>
+                            <TD> <input type="button" VALUE="CONVERT" onclick="CONVERT()"></TD>
+                            <TD> <input type="button"value="RESET"onclick="RESET()"></TD>
+                        </TR>
+                    </TABLE>
+                    </CENTER>
+    </body>
+</html>

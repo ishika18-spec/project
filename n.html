@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title> N</title>
+        <script>
+            function tanshi()
+            {
+            var a,b;
+            b=document.getElementById('b').value;
+            for(a=1;a<=b;a++)
+            {
+                if(a%2==0)
+                document.write(a+"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;")
+            }
+            if(a%10==0)
+            {
+                document.write("<br>")
+            }
+            }
+        </script>
+    </head>
+    <body bgcolor="lavender">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <center>
+            <table cellpadding="20">
+                <tr>
+                    <td> ENTER ANY NUMBER :</td>
+                    <TD> <input type="text" id="b"></TD>
+                </tr>
+                <tr>
+                    <td> <input type="button" value="click" onclick="tanshi()"></td>
+                </tr>
+            </table>
+        </center>
+    </body>
+</html>

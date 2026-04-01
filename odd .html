@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title>
+            EVEN/ODD
+        </title>
+        <script>
+            function three()
+            {
+                var a;
+                a=document.getElementById('a').value;
+            if(a%2==0)
+        {
+            document.getElementById('b').value="Yes, it is even number.";
+        }
+        else
+        {
+          document.getElementById('b').value="Yes, it is a odd number."; 
+        }
+    }
+    function RESET()
+            {
+                var a,b;
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="LAVENDER">
+        <CENTER><H1><B>EVEN & ODD</B></H1></CENTER>
+        <HR>
+            <BR>
+                <BR>
+                    <CENTER>
+                        <TABLE CELLPADDING="15">
+                            <TR>
+                                <TD>
+                                    ENTER THE NUMBER :
+                                </TD>
+                                <TD>
+                                    <input type="text" id="a">
+                                </TD>
+                            </TR>
+                            <TR>
+                                <TD>
+                                    EVEN & ODD :
+                                </TD>
+                                <TD>
+                                    <input type="text" id="b">
+                                </TD>
+                            </TR>
+                            <TR>
+                                <TD> 
+                                    <input type="button" value="EVEN & ODD" onclick="three()">
+                                    
+                                </TD>
+                                <TD>
+                                 <input type="button" value="OVER MOUSE" onpointerover="three()">
+                                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                <input type="button" value="RESET" onclick="RESET()">
+                            </TD>
+                            </TR>
+                        </TABLE>
+                    </CENTER>
+    </body>
+</html>

@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <title>
+            LEAP YEAR
+        </title>
+        <script>
+            function LEAP()
+            {
+                var a,b;
+                a=document.getElementById('a').value;
+                if(a%4==0 ||a%400==0 && a%100!==0)
+            {
+                document.getElementById('b').value="Yes";
+            }
+            else
+            {
+                document.getElementById('b').value="No";
+            }
+            }
+            function RESET()
+            {
+                a=document.getElementById('a').value="";
+                b=document.getElementById('b').value="";
+            }
+        </script>
+    </head>
+    <body bgcolor="POWDERBLUE">
+        <center><h1><B>LEAP&nbsp;&nbsp; YEAR&nbsp;&nbsp;  OR &nbsp;&nbsp; NOT&nbsp;&nbsp;</B></h1></center>
+        <HR>
+            <BR>
+                <BR>
+                    <center>
+                    <table CELLPADDING="15">
+                        <tr>
+                            <td> ENTER THE YEAR :</td>
+                            <td><input type="text" id="a"></td>
+                        </tr>
+                        <tr>
+                            <td> LEAP YEAR OR NOT :</td>
+                            <TD><input type="text" id="b"></TD>
+                        </tr>
+                        <TR>
+                            <td><input type="button" value="LEAP YEAR OR NOT" onclick="LEAP()"></td> 
+                            <td><input type="button" value="OVER MOUSE" onpointerover="LEAP()">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                             <input type="button" value="RESET" onpointerover="RESET()"></td>
+                        </TR>
+                    </table>
+                    </center>
+    </body>
+</html>

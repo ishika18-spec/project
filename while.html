@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <title>
+            while loop
+        </title>
+    </head>
+    <body bgcolor="powderblue">
+        <Br>
+            <br>
+            <br>
+        enter any number:
+        <input type="text" id="a">
+        <br>
+        <input type="button" value="click" onclick="tanshi()">
+        <script>
+            function tanshi()
+            {
+            var a,b,c,d,e,f,g;
+            a=document.getElementById('a').value;
+             b=a%10;
+            e=Math.floor(a/10);
+             c=e%10; 
+             f=Math.floor(a/100);
+              d=f%10;
+             g=Math.floor(a/10);
+if(b>=c && b>=d)
+{
+    document.getElementById('a').value=b;
+}
+ else if(c>=d && c>=b)
+ {
+    document.getElementById('a').value=c;
+ }
+ else
+ {
+    document.getElementById('a').value=f;
+ }
+
+    }
+        </script>
+    </body>
+</html>
